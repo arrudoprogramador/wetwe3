@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Aquisição oficial de ingressos e gestão de cotas — CCBB São Paulo (Versão 2.0).">
+  <meta name="theme-color" content="#181512">
+  <title>Ingressos — CCBB São Paulo | Centro Histórico</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="Css/footer.css">
+  <link rel="stylesheet" href="Css/variables.css">
+  <link rel="stylesheet" href="Css/base.css">
+  <link rel="stylesheet" href="Css/ingressos.css">
+  <link rel="stylesheet" href="Css/language.css">
+</head>
+
+<body class="ingressos-page">
+
+
+  <header class="ing-header">
+    <div class="ing-header__inner">
+      <a href="index.html" class="ing-header__logo"
+        aria-label="CCBB São Paulo Bilheteria Oficial — Voltar para a página inicial">
+        <span class="ing-header__logo-icon" aria-hidden="true">
+          <img src="img/logo.png" alt="Logo CCBB" class="ing-header__logo-img">
+        </span>
+        <div class="ing-header__logo-text">
+          <strong>CCBB São Paulo</strong>
+          <span>Bilheteria Oficial</span>
+        </div>
+      </a>
+
+      <div class="ing-header__actions">
+        <a href="index.html" class="ing-header__back-btn" aria-label="Voltar ao site — portal principal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span>Voltar ao site</span>
+        </a>
+        <details class="ccbb-language" data-language-switcher>
+          <summary class="ccbb-language__trigger" aria-label="Idioma do site: Português (Brasil). Alterar idioma.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+            <span data-language-current>PT-BR</span>
+          </summary>
+          <div class="ccbb-language__menu" role="group" aria-label="Escolha o idioma">
+            <button type="button" class="ccbb-language__option" data-locale="pt-BR" aria-pressed="true">Português
+              (Brasil)</button>
+            <button type="button" class="ccbb-language__option" data-locale="en" aria-pressed="false">English</button>
+            <button type="button" class="ccbb-language__option" data-locale="es" aria-pressed="false">Español</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="ing-hero">
+    <div class="ing-hero__wrap">
+      <span class="ing-hero__tag">Rua Álvares Penteado, 112 · Centro Histórico</span>
+      <h1 class="ing-hero__title">Aquisição de Ingressos</h1>
+      <p class="ing-hero__sub">
+        Selecione a atividade, escolha a data e o horário, defina a cota de acesso e emita seu voucher com QR Code.
+      </p>
+
+
+      <nav class="ing-stepper" aria-label="Etapas da emissão">
+        <div class="ing-step-item is-active" data-step="1">
+          <span class="ing-step-num">1</span>
+          <span>Atividade</span>
+        </div>
+        <div class="ing-step-item" data-step="2">
+          <span class="ing-step-num">2</span>
+          <span>Data e Horário</span>
+        </div>
+        <div class="ing-step-item" data-step="3">
+          <span class="ing-step-num">3</span>
+          <span>Cotas e Bilhetes</span>
+        </div>
+        <div class="ing-step-item" data-step="4">
+          <span class="ing-step-num">4</span>
+          <span>Identificação</span>
+        </div>
+        <div class="ing-step-item" data-step="5">
+          <span class="ing-step-num">5</span>
+          <span>Voucher Emitido</span>
+        </div>
+      </nav>
+    </div>
+  </section>
+
+
+  <main class="ing-main">
+    <div class="ing-grid">
+
+
+      <section class="ing-panel" aria-live="polite">
+
+
+        <div class="ing-panel-step is-active" id="step-1">
+          <div class="ing-panel__header">
+            <h2 class="ing-panel__title">Selecione a exposição ou evento</h2>
+            <p class="ing-panel__desc">Pesquise ou filtre as atividades em cartaz no CCBB São Paulo.</p>
+          </div>
+
+
+          <div class="ing-search-bar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="ing-search-atracao" class="ing-search-input"
+              placeholder="Buscar por título ou descrição (ex: Marlene Barros, Teatro, Cinema)..."
+              aria-label="Buscar atividade cultural">
+          </div>
+
+
+          <div class="ing-filter-tabs" id="ing-filter-tabs" role="group" aria-label="Filtrar atividades por tipo">
+            <button type="button" class="ing-tab-btn is-active" data-filter="todos">Todas</button>
+            <button type="button" class="ing-tab-btn" data-filter="exposicao">Exposições</button>
+            <button type="button" class="ing-tab-btn" data-filter="teatro">Teatro</button>
+            <button type="button" class="ing-tab-btn" data-filter="cinema">Cinema</button>
+            <button type="button" class="ing-tab-btn" data-filter="educativo">Educativo</button>
+          </div>
+
+          <div class="ing-attractions-list" id="ing-attractions-list">
+
+          </div>
+        </div>
+
+
+        <div class="ing-panel-step" id="step-2">
+          <div class="ing-panel__header">
+            <h2 class="ing-panel__title">Escolha o dia e o horário</h2>
+            <p class="ing-panel__desc">O museu abre de quarta a segunda, das 9h às 20h (fechado às terças-feiras).</p>
+          </div>
+
+          <label class="ing-field-label">Dia da visita:</label>
+          <div class="ing-dates-grid" id="ing-dates-grid"></div>
+
+          <label class="ing-field-label" style="margin-top: 14px;">Horário da sessão / entrada:</label>
+          <div class="ing-times-grid" id="ing-times-grid"></div>
+        </div>
+
+
+        <div class="ing-panel-step" id="step-3">
+          <div class="ing-panel__header">
+            <h2 class="ing-panel__title">Cotas e Seleção de Bilhetes</h2>
+            <p class="ing-panel__desc">Adicione bilhetes à bandeja. Você pode remover um bilhete específico a qualquer
+              momento sem perder os demais.</p>
+          </div>
+
+
+          <div class="ing-cotas-selector">
+            <span class="ing-cotas-title">Selecione a cota de acesso do visitante:</span>
+            <div class="ing-cotas-radios" id="ing-cotas-radios">
+              <label class="ing-cota-option">
+                <input type="radio" name="cota-tipo" value="padrao" checked>
+                <span>Cota Geral</span>
+              </label>
+              <label class="ing-cota-option">
+                <input type="radio" name="cota-tipo" value="menor">
+                <span>Cota Menor</span>
+              </label>
+              <label class="ing-cota-option">
+                <input type="radio" name="cota-tipo" value="estrangeiro">
+                <span>Cota Estrangeiro</span>
+              </label>
+            </div>
+            <div class="ing-cota-desc-box" id="cota-descricao-texto">
+              Cota Geral (Padrão): acesso geral com documento / CPF do titular.
+            </div>
+            <p class="ing-cota-privilege-note">
+              Na <em>Cota Menor</em>, o museu não registra os dados do menor. A <em>Cota Fila</em> atende grandes lotes
+              e visitantes que preferem não informar dados pessoais.
+            </p>
+          </div>
+
+          <div class="ing-tray-section">
+            <span class="ing-field-label">Clique para adicionar bilhetes à bandeja (máx. 4):</span>
+            <div class="ing-tray-actions">
+              <button type="button" class="ing-btn-add-ticket" id="btn-add-gratis">
+                <span>+ Adicionar Ingresso Gratuito</span>
+              </button>
+              <button type="button" class="ing-btn-add-ticket" id="btn-add-inteira" style="display: none;">
+                <span>+ Adicionar Inteira (R$ 30)</span>
+              </button>
+              <button type="button" class="ing-btn-add-ticket" id="btn-add-meia" style="display: none;">
+                <span>+ Adicionar Meia (R$ 15)</span>
+              </button>
+            </div>
+
+            <div class="ing-tray-header">
+              <span>Bilhetes na Bandeja (<strong id="ing-tray-count">0</strong>):</span>
+              <span style="font-size: 0.75rem; color: var(--ccbb-bronze-muted);">Clique em "Remover" para retirar um
+                item específico</span>
+            </div>
+            <ul class="ing-tray-list" id="ing-tray-list">
+            </ul>
+          </div>
+        </div>
+
+        <div class="ing-panel-step" id="step-4">
+          <div class="ing-panel__header">
+            <h2 class="ing-panel__title">Identificação do Visitante</h2>
+            <p class="ing-panel__desc" id="step-4-desc">Preencha os dados obrigatórios conforme as regras da cota
+              selecionada.</p>
+          </div>
+
+          <form id="ing-form-titular" onsubmit="return false;" class="ing-form-grid" novalidate>
+            <div class="ing-form-group ing-form-group--full" id="group-nome">
+              <label for="ing-nome" class="ing-field-label" id="label-ing-nome">Nome Completo do Titular *</label>
+              <input type="text" id="ing-nome" class="ing-input" placeholder="Ex: Maria Aparecida Silva" required>
+            </div>
+
+            <div class="ing-form-group">
+              <label for="ing-email" class="ing-field-label">E-mail para confirmação *</label>
+              <input type="email" id="ing-email" class="ing-input" placeholder="visitante@email.com" required>
+            </div>
+
+            <div class="ing-form-group" id="group-cpf">
+              <label for="ing-doc" class="ing-field-label" id="label-ing-doc">CPF do Titular (11 dígitos) *</label>
+              <input type="text" id="ing-doc" class="ing-input" inputmode="numeric" maxlength="14"
+                placeholder="000.000.000-00">
+              <p class="ing-field-help" id="help-ing-doc">Obrigatório para Cota Geral e Cota Menor (CPF do responsável).</p>
+            </div>
+
+            <div class="ing-form-group ing-form-group--full">
+              <span class="ing-field-label">Necessidades de Acessibilidade:</span>
+              <label class="ing-checkbox-label">
+                <input type="checkbox" name="acessibilidade" value="cadeira">
+                <span>Cadeirante / Mobilidade reduzida (entrada acessível pela porta lateral)</span>
+              </label>
+              <label class="ing-checkbox-label">
+                <input type="checkbox" name="acessibilidade" value="libras">
+                <span>Mediação educativa em Libras</span>
+              </label>
+            </div>
+          </form>
+        </div>
+
+
+        <div class="ing-panel-step" id="step-5">
+          <div class="ing-voucher-wrapper">
+            <div class="ing-voucher-top-summary">
+              <div class="ing-status-tag ing-status-tag--ok ing-voucher-status" id="voucher-status-tag">
+                Reserva confirmada · Ingressos emitidos
+              </div>
+              <div class="ing-voucher-order-meta">
+                <span>Localizador do pedido: <strong id="voucher-locator">CCBB-000000</strong></span>
+                <span id="voucher-count-summary">1 ingresso individual gerado</span>
+              </div>
+            </div>
+
+            <div class="ing-print-sheet-head" aria-hidden="true">
+              <strong>CCBB SÃO PAULO — COMPROVANTE DE INGRESSOS EMITIDOS</strong>
+              <span id="voucher-print-meta">Rua Álvares Penteado, 112 · Centro Histórico · Apresente na portaria</span>
+            </div>
+
+            <div class="ing-tickets-deck" id="voucher-tickets-deck" aria-label="Ingressos emitidos para acesso"></div>
+
+            <div class="ing-voucher-buttons">
+              <button type="button" class="ing-btn ing-btn--confirm" id="ing-btn-print">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                <span>Salvar PDF / Imprimir Ingressos</span>
+              </button>
+              <button type="button" class="ing-btn ing-btn--prev ing-btn--reset" id="ing-btn-reset">
+                <span>Nova emissão de bilhetes</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+
+        <div id="ing-step-alert" class="ing-login-error ing-step-alert" role="alert" aria-live="assertive" hidden></div>
+
+        <div class="ing-nav-actions">
+          <button type="button" class="ing-btn ing-btn--prev" id="ing-btn-prev" style="display: none;">
+            <span>Voltar</span>
+          </button>
+          <button type="button" class="ing-btn ing-btn--next" id="ing-btn-next">
+            <span>Continuar</span>
+          </button>
+        </div>
+
+      </section>
+
+
+      <aside class="ing-summary" aria-label="Resumo do pedido">
+        <h2 class="ing-summary__title">Resumo da Visita</h2>
+
+        <div class="ing-summary__row">
+          <span class="ing-summary__label">Atividade:</span>
+          <span class="ing-summary__val" id="summary-atracao">Nenhuma selecionada</span>
+        </div>
+        <div class="ing-summary__row">
+          <span class="ing-summary__label">Espaço:</span>
+          <span class="ing-summary__val" id="summary-local">CCBB São Paulo</span>
+        </div>
+        <div class="ing-summary__row">
+          <span class="ing-summary__label">Data:</span>
+          <span class="ing-summary__val" id="summary-data">A definir</span>
+        </div>
+        <div class="ing-summary__row">
+          <span class="ing-summary__label">Horário:</span>
+          <span class="ing-summary__val" id="summary-horario">A definir</span>
+        </div>
+        <div class="ing-summary__row">
+          <span class="ing-summary__label">Cota:</span>
+          <span class="ing-summary__val" id="summary-cota">Geral</span>
+        </div>
+        <div class="ing-summary__row">
+          <span class="ing-summary__label">Quantidade:</span>
+          <span class="ing-summary__val" id="summary-qtd">0 bilhetes</span>
+        </div>
+
+        <div class="ing-summary__total">
+          <span>Total:</span>
+          <span class="ing-summary__total-val" id="summary-total">Gratuito</span>
+        </div>
+
+        <div class="ing-summary__help">
+          <strong>Informações úteis</strong>
+          <ul>
+            <li>Metrô São Bento (Linha 1-Azul), 220 m</li>
+            <li>Van gratuita a partir do estacionamento conveniado (Rua da Consolação, 228)</li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="ccbb-footer" aria-label="Rodapé do CCBB São Paulo">
+    <div class="ccbb-wrap ccbb-footer__inner">
+      <div class="ccbb-footer__layout">
+        <div class="ccbb-footer__newsletter">
+          <span class="ccbb-footer__tag">Boletim Cultural</span>
+          <h2 class="ccbb-footer__title">Receba novas exposições e abertura de ingressos</h2>
+          <p class="ccbb-footer__desc">
+            Enviamos um resumo quinzenal com estreias, sessões comentadas de cinema e oficinas gratuitas do CCBB
+            Educativo.
+          </p>
+          <form class="ccbb-footer__form" id="ccbb-newsletter-form" novalidate>
+            <label for="ccbb-newsletter-email" class="sr-only">Seu e-mail para receber a programação</label>
+            <input type="email" id="ccbb-newsletter-email" name="email" placeholder="seu.email@exemplo.com" required
+              autocomplete="email">
+            <button type="submit">Inscrever-se</button>
+          </form>
+          <p class="ccbb-footer__feedback" id="ccbb-newsletter-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="ccbb-footer__links">
+          <div>
+            <h3>Programação</h3>
+            <ul>
+              <li><a href="#vitrine-section">Em cartaz agora</a></li>
+              <li><a href="#vitrine-section">Exposições e mostras</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Visita</h3>
+            <ul>
+              <li><a href="https://www.google.com/maps/search/CCBB%20S%C3%A3o%20Paulo%20S%C3%A3o%20Paulo"
+                  target="_blank">Rua Álvares Penteado, 112, Centro Histórico</a></li>
+              <li><a href="tel:+551142970600">(11) 4297-0600</a></li>
+              <li><a href="#vitrine-section">Quarta a segunda, 9h às 20h</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Unidades</h3>
+            <ul>
+              <li><a href="https://ccbb.com.br/sao-paulo/" target="_blank">São Paulo</a></li>
+              <li><a href="https://ccbb.com.br/rio-de-janeiro/" target="_blank">Rio de Janeiro</a></li>
+              <li><a href="https://ccbb.com.br/brasilia/" target="_blank">Brasília</a></li>
+              <li><a href="https://ccbb.com.br/belo-horizonte/" target="_blank">Belo Horizonte</a></li>
+              <li><a href="https://ccbb.com.br/salvador/" target="_blank">Salvador</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Explorar</h3>
+            <ul>
+              <li><a href="#hero-section">Início</a></li>
+              <li><a href="gestao.html">Recepção</a></li>
+              <li><a href="#como-fizemos">Como fizemos</a></li>
+              <li><a href="ingressos.html">Retirar ingressos</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ccbb-footer__foot">
+        <span>CCBB São Paulo</span>
+        <span>Entrada gratuita • Centro Cultural Banco do Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="Js/footer.js"></script>
+  <script src="Js/dados.js"></script>
+  <script src="Js/bilhetes-store.js"></script>
+  <script src="Js/i18n.js"></script>
+  <script src="Js/ingressos.js"></script>
+</body>
+
+</html>

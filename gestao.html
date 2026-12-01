@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description"
+    content="Painel da recepção do CCBB São Paulo para consulta de bilhetes emitidos, registro de grupos do Educativo e fechamento diário.">
+  <meta name="theme-color" content="#181512">
+  <title>Recepção — CCBB São Paulo | Centro Histórico</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="Css/variables.css">
+  <link rel="stylesheet" href="Css/base.css">
+  <link rel="stylesheet" href="Css/ingressos.css">
+  <link rel="stylesheet" href="Css/gestao-login.css">
+  <link rel="stylesheet" href="Css/language.css">
+</head>
+
+<body class="ingressos-page is-login">
+
+  <header class="ing-header">
+    <div class="ing-header__inner">
+      <a href="index.html" class="ing-header__logo"
+        aria-label="CCBB São Paulo Atendimento e Recepção — Voltar para a página inicial">
+        <span class="ing-header__logo-icon" aria-hidden="true">
+          <img src="img/logo.png" alt="Logo CCBB" class="ing-header__logo-img">
+        </span>
+        <div class="ing-header__logo-text">
+          <strong>CCBB São Paulo</strong>
+          <span>Atendimento e Recepção</span>
+        </div>
+      </a>
+
+      <nav class="ing-header__actions" aria-label="Navegação rápida">
+        <div class="ing-admin-session" id="gestao-session-bar" hidden>
+          <span class="ing-admin-session__badge" id="gestao-admin-nome">Adm</span>
+          <button type="button" class="ing-header__back-btn" id="btn-logout-admin"
+            aria-label="Sair — encerrar sessão administrativa">
+            <span>Sair</span>
+          </button>
+        </div>
+        <a href="index.html" class="ing-header__back-btn" aria-label="Voltar ao site — portal principal">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span>Voltar ao site</span>
+        </a>
+        <details class="ccbb-language" data-language-switcher>
+          <summary class="ccbb-language__trigger" aria-label="Idioma do site: Português (Brasil). Alterar idioma.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+            <span data-language-current>PT-BR</span>
+          </summary>
+          <div class="ccbb-language__menu" role="group" aria-label="Escolha o idioma">
+            <button type="button" class="ccbb-language__option" data-locale="pt-BR" aria-pressed="true">Português
+              (Brasil)</button>
+            <button type="button" class="ccbb-language__option" data-locale="en" aria-pressed="false">English</button>
+            <button type="button" class="ccbb-language__option" data-locale="es" aria-pressed="false">Español</button>
+          </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ing-page-main">
+    <section class="ing-login-gate" id="gestao-login-gate" aria-labelledby="login-gate-title">
+      <div class="ing-login-shell">
+        <div class="ing-login-visual" aria-hidden="true">
+          <div class="ing-login-visual__top">
+            <span class="ing-login-visual__mark">CCBB</span>
+            <span class="ing-login-visual__location">São Paulo</span>
+          </div>
+
+          <div class="ing-login-visual__statement">
+            <span class="ing-login-visual__kicker">Centro Cultural Banco do Brasil</span>
+            <p>Cultura e acolhimento<br><em>em cada visita.</em></p>
+            <span class="ing-login-visual__rule"></span>
+          </div>
+
+          <div class="ing-login-visual__facts">
+            <div class="ing-login-visual__fact">
+              <span>Endereço</span>
+              <strong>Rua Álvares Penteado, 112</strong>
+            </div>
+            <div class="ing-login-visual__fact">
+              <span>Visitação</span>
+              <strong>Quarta a segunda, das 9h às 20h</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="ing-login-card">
+          <div class="ing-login-card__brand">
+            <span class="ing-login-card__emblem-frame">
+              <img src="img/logo.png" alt="Emblema do Banco do Brasil" class="ing-login-card__emblem">
+            </span>
+            <span class="ing-login-card__eyebrow">Área Restrita · Administração</span>
+          </div>
+
+          <span class="ing-login-card__status">Acesso institucional</span>
+
+          <h2 class="ing-login-card__title" id="login-gate-title">Acesso à Recepção</h2>
+          <p class="ing-login-card__sub">
+            Área exclusiva para administradores autorizados. Use suas credenciais para consultar bilhetes, registrar
+            grupos do Educativo e conferir o fechamento do dia.
+          </p>
+
+          <form class="ing-login-form" id="gestao-login-form" novalidate>
+            <div class="ing-login-field">
+              <label for="login-usuario" class="ing-login-label">Usuário administrativo</label>
+              <div class="ing-login-control">
+                <svg class="ing-login-control__icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="12" cy="8" r="3.5"></circle>
+                  <path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"></path>
+                </svg>
+                <input type="text" id="login-usuario" name="usuario" class="ing-login-input" autocomplete="username"
+                  required placeholder="Digite seu usuário">
+              </div>
+            </div>
+
+            <div class="ing-login-field">
+              <label for="login-senha" class="ing-login-label">Senha de acesso</label>
+              <div class="ing-password-wrap">
+                <svg class="ing-login-control__icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="5" y="10" width="14" height="10" rx="2"></rect>
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+                </svg>
+                <input type="password" id="login-senha" name="senha" class="ing-login-input ing-login-input--password"
+                  autocomplete="current-password" required placeholder="Digite sua senha">
+                <button type="button" class="ing-password-toggle" id="btn-toggle-senha" aria-label="Mostrar senha"
+                  aria-pressed="false">
+                  <svg class="ing-eye ing-eye--open" width="19" height="19" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"></path>
+                    <circle cx="12" cy="12" r="2.8"></circle>
+                  </svg>
+                  <svg class="ing-eye ing-eye--closed" width="19" height="19" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M3 3l18 18"></path>
+                    <path d="M10.6 5.2A10.7 10.7 0 0 1 12 5c6.2 0 10 7 10 7a17 17 0 0 1-2.7 3.4"></path>
+                    <path d="M6.4 6.5A17 17 0 0 0 2 12s3.8 7 10 7a10.6 10.6 0 0 0 3.5-.6"></path>
+                    <path d="M9.6 9.7a3 3 0 0 0 4.2 4.2"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="ing-login-error" id="login-erro" role="alert" aria-live="assertive" hidden></div>
+
+            <button type="submit" class="ing-btn ing-btn--confirm ing-login-submit" id="btn-login-submit">
+              <span>Entrar na Recepção</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M4 12h15M13 6l6 6-6 6"></path>
+              </svg>
+            </button>
+          </form>
+
+          <details class="ing-login-demo">
+            <summary>Credenciais de demonstração</summary>
+            <div class="ing-login-demo__body">
+              <span>Administrador Geral</span>
+              <span><code>admin</code> / <code>ccbb2026</code></span>
+            </div>
+          </details>
+
+          <a href="index.html" class="ing-login-back-to-site">Voltar ao site</a>
+        </div>
+      </div>
+    </section>
+    <!-- /#gestao-login-gate -->
+
+    <div id="gestao-conteudo-protegido" hidden>
+      <section class="ing-hero">
+        <div class="ing-hero__wrap">
+          <span class="ing-hero__tag">Operação Diária · Centro Histórico</span>
+          <h1 class="ing-hero__title">Recepção e Fluxo de Visitantes</h1>
+          <p class="ing-hero__sub">
+            Consulte os bilhetes emitidos no dia, registre grupos escolares do Educativo em lote e confira o fechamento
+            da portaria com a contagem dos andares.
+          </p>
+
+          <nav class="ing-top-nav" id="gestao-top-nav" role="tablist" aria-label="Áreas da recepção">
+            <button type="button" class="ing-top-tab is-active" role="tab" aria-selected="true" data-view="rf02">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+              </svg>
+              <span>Bilhetes Emitidos</span>
+              <span class="ing-nav-badge" id="nav-badge-total">0</span>
+            </button>
+            <button type="button" class="ing-top-tab" role="tab" aria-selected="false" data-view="rf04">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              <span>Grupos do Educativo</span>
+            </button>
+            <button type="button" class="ing-top-tab" role="tab" aria-selected="false" data-view="rf05">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+              <span>Fechamento do Dia</span>
+            </button>
+            <button type="button" class="ing-top-tab" role="tab" aria-selected="false" data-view="todos">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" />
+                <rect x="14" y="3" width="7" height="7" />
+                <rect x="14" y="14" width="7" height="7" />
+                <rect x="3" y="14" width="7" height="7" />
+              </svg>
+              <span>Visão Geral</span>
+            </button>
+          </nav>
+        </div>
+      </section>
+
+      <div class="ing-main">
+
+        <!-- Resumo rápido da operação -->
+        <div class="ing-kpi-strip" aria-label="Indicadores do dia">
+          <div class="ing-kpi-item">
+            <span class="ing-kpi-label">Bilhetes ativos hoje</span>
+            <strong class="ing-kpi-val" id="kpi-total-bilhetes">0</strong>
+          </div>
+          <div class="ing-kpi-item">
+            <span class="ing-kpi-label">Participantes do Educativo</span>
+            <strong class="ing-kpi-val" id="kpi-total-educativo">0</strong>
+          </div>
+          <div class="ing-kpi-item">
+            <span class="ing-kpi-label">Cotas especiais e fila</span>
+            <strong class="ing-kpi-val" id="kpi-total-especiais">0</strong>
+          </div>
+        </div>
+
+        <!-- Consulta de Bilhetes com Paginação de 20 por Página -->
+        <section class="ing-view-section is-active" id="view-rf02" aria-labelledby="titulo-bilhetes">
+          <div class="ing-gestao-card">
+            <div class="ing-panel__header">
+              <div class="ing-panel__header-top">
+                <div>
+                  <h2 class="ing-panel__title" id="titulo-bilhetes">Bilhetes Emitidos e Emissão de Balcão</h2>
+                  <p class="ing-panel__desc">
+                    Emissão presencial no balcão da Recepção e consulta paginada de bilhetes ativos.
+                  </p>
+                </div>
+                <span class="ing-privilege-pill" id="gestao-privilege-pill">Alçada: Administrador Geral</span>
+              </div>
+            </div>
+
+            <form class="ing-balcao-box" id="gestao-balcao-form" novalidate>
+              <div class="ing-balcao-box__head">
+                <strong>Emissão presencial no balcão</strong>
+                <span>Permite emitir qualquer cota no atendimento assistido, inclusive a Cota Fila (sem CPF).</span>
+              </div>
+              <div class="ing-balcao-grid">
+                <div class="ing-balcao-field">
+                  <label for="balcao-atracao" class="ing-field-label">Atividade Cultural</label>
+                  <select id="balcao-atracao" class="ing-select"></select>
+                </div>
+                <div class="ing-balcao-field">
+                  <label for="balcao-cota" class="ing-field-label">Cota de Acesso</label>
+                  <select id="balcao-cota" class="ing-select"></select>
+                </div>
+                <div class="ing-balcao-field">
+                  <label for="balcao-tipo-ingresso" class="ing-field-label">Tipo de Ingresso</label>
+                  <select id="balcao-tipo-ingresso" class="ing-select"></select>
+                </div>
+                <div class="ing-balcao-field" id="group-balcao-titular">
+                  <label for="balcao-titular" class="ing-field-label">Visitante (opcional na Cota Fila)</label>
+                  <input type="text" id="balcao-titular" class="ing-input" placeholder="Visitante Cota Fila">
+                </div>
+                <div class="ing-balcao-field ing-balcao-field--qtd">
+                  <label for="balcao-qtd" class="ing-field-label">Qtd.</label>
+                  <input type="number" id="balcao-qtd" class="ing-input" min="1" max="10" value="1">
+                </div>
+                <div class="ing-balcao-field ing-balcao-field--action">
+                  <button type="submit" class="ing-btn ing-btn--confirm" id="btn-emitir-balcao">
+                    <span>+ Emitir no Balcão</span>
+                  </button>
+                </div>
+              </div>
+              <div id="balcao-feedback" class="ing-alert-sucesso" role="status" aria-live="polite" hidden></div>
+            </form>
+
+            <div class="ing-gestao-controls">
+              <div class="ing-gestao-search">
+                <label for="gestao-busca" class="ing-field-label">Buscar visitante, localizador ou atração</label>
+                <div class="ing-search-bar" style="margin-bottom: 0;">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <input type="text" id="gestao-busca" class="ing-search-input"
+                    placeholder="Ex.: Ana Clara, CCBB-840001 ou Marlene Barros" autocomplete="off">
+                </div>
+              </div>
+
+              <div class="ing-gestao-filter">
+                <label for="gestao-filtro-cota" class="ing-field-label">Tipo de cota</label>
+                <select id="gestao-filtro-cota" class="ing-select">
+                  <option value="todos">Todas as cotas</option>
+                  <option value="padrao">Cota Geral (Padrão)</option>
+                  <option value="menor">Cota Menor</option>
+                  <option value="estrangeiro">Cota Estrangeiro</option>
+                  <option value="fila">Cota Fila</option>
+                </select>
+              </div>
+
+              <button type="button" class="ing-btn-clear" id="btn-limpar-filtros" hidden>
+                Limpar filtros
+              </button>
+            </div>
+
+            <div id="gestao-undo-bar" class="ing-undo-bar" role="status" aria-live="polite" hidden>
+              <span id="gestao-undo-texto"></span>
+              <button type="button" class="ing-btn-undo" id="btn-desfazer-cancelamento">Desfazer</button>
+            </div>
+
+            <div class="ing-table-wrap">
+              <table class="ing-table" aria-label="Lista de bilhetes emitidos">
+                <thead>
+                  <tr>
+                    <th scope="col">Localizador</th>
+                    <th scope="col">Visitante</th>
+                    <th scope="col">Atividade</th>
+                    <th scope="col">Data</th>
+                    <th scope="col">Cota</th>
+                    <th scope="col">Ingresso</th>
+                    <th scope="col">Horário</th>
+                    <th scope="col">Ação</th>
+                  </tr>
+                </thead>
+                <tbody id="gestao-tabela-body">
+                  <!-- Preenchido dinamicamente -->
+                </tbody>
+              </table>
+            </div>
+
+            <div class="ing-paginacao-bar">
+              <button type="button" class="ing-btn-page" id="btn-pagina-anterior">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+                <span>Página anterior</span>
+              </button>
+              <span id="gestao-paginacao-info" class="ing-paginacao-info" aria-live="polite">Exibindo 0 de 0
+                bilhetes</span>
+              <button type="button" class="ing-btn-page" id="btn-proxima-pagina">
+                <span>Próxima página</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Registro em Lote do Setor Educativo -->
+        <section class="ing-view-section" id="view-rf04" aria-labelledby="titulo-educativo">
+          <div class="ing-educativo-box">
+            <div class="ing-panel__header">
+              <h2 class="ing-panel__title" id="titulo-educativo">Registro em Lote — Educativo</h2>
+              <p class="ing-panel__desc">
+                Cole a lista de nomes entregue pela equipe do Educativo, com um participante por linha, para emitir
+                todos os bilhetes gratuitos de uma só vez.
+              </p>
+            </div>
+
+            <div class="ing-form-group">
+              <label for="edu-atividade" class="ing-field-label">Atividade educativa</label>
+              <select id="edu-atividade" class="ing-select">
+                <option value="Visita Educativa Mediada">Visita Educativa Mediada</option>
+                <option value="Tardes Brincantes">Tardes Brincantes</option>
+                <option value="Visita Bilíngue em Libras">Visita Bilíngue em Libras</option>
+              </select>
+            </div>
+
+            <div class="ing-form-group" style="margin-top: 16px;">
+              <label for="edu-lista-nomes" class="ing-field-label">Lista de participantes (um nome por linha)</label>
+              <textarea id="edu-lista-nomes" class="ing-textarea-lote"
+                placeholder="Ana Beatriz Oliveira&#10;Carlos Eduardo Santos&#10;Mariana Ferreira Lima"></textarea>
+              <span id="edu-contador-linhas" class="ing-gestao-helper">0 participantes na lista</span>
+            </div>
+
+            <div class="ing-gestao-actions-row">
+              <button type="button" class="ing-btn ing-btn--confirm" id="btn-processar-lote">
+                <span>Registrar participantes</span>
+              </button>
+            </div>
+
+            <div id="edu-feedback" class="ing-alert-sucesso" role="status" aria-live="polite" hidden>
+              <span id="edu-feedback-texto"></span>
+              <button type="button" class="ing-alert-link" id="btn-ir-para-bilhetes">Ver na lista de bilhetes</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Fechamento Diário -->
+        <section class="ing-view-section" id="view-rf05" aria-labelledby="titulo-fechamento">
+          <div class="ing-gestao-card">
+            <div class="ing-panel__header">
+              <h2 class="ing-panel__title" id="titulo-fechamento">Fechamento Diário</h2>
+              <p class="ing-panel__desc">
+                Compare o total de bilhetes retirados na portaria com a contagem dos andares e copie o resumo pronto
+                para enviar por e-mail à administração.
+              </p>
+            </div>
+
+            <div class="ing-form-group" style="max-width: 260px; margin-bottom: 18px;">
+              <label for="fechamento-data" class="ing-field-label">Data operacional da visita</label>
+              <input type="date" id="fechamento-data" class="ing-input">
+            </div>
+
+            <div class="ing-fechamento-grid">
+              <div class="ing-fechamento-metric">
+                <span>Bilhetes emitidos</span>
+                <strong id="fechamento-total-emitidos">0</strong>
+              </div>
+
+              <div class="ing-fechamento-metric">
+                <label for="fechamento-contagem-andares" class="ing-fechamento-label">Contagem nos andares</label>
+                <input type="number" inputmode="numeric" id="fechamento-contagem-andares"
+                  class="ing-input ing-fechamento-input" min="0" step="1" placeholder="0"
+                  aria-describedby="fechamento-status-tag">
+              </div>
+
+              <div class="ing-fechamento-metric ing-fechamento-metric--diff">
+                <span>Diferença</span>
+                <strong id="fechamento-diferenca">—</strong>
+              </div>
+            </div>
+
+            <div>
+              <span id="fechamento-status-tag" class="ing-status-tag ing-status-tag--atencao" role="status"
+                aria-live="polite">
+                Informe a contagem dos andares para conferir o fechamento.
+              </span>
+            </div>
+
+            <section class="ing-fechamento-resumo-grupo" aria-labelledby="fechamento-cotas-title">
+              <h3 class="ing-fechamento-resumo-titulo" id="fechamento-cotas-title">Distribuição por cota</h3>
+              <div class="ing-fechamento-resumo-cotas" id="fechamento-resumo-cotas"
+                aria-label="Distribuição de bilhetes por cota"></div>
+            </section>
+
+            <section class="ing-fechamento-resumo-grupo" aria-labelledby="fechamento-tipos-title">
+              <h3 class="ing-fechamento-resumo-titulo" id="fechamento-tipos-title">Distribuição por tipo de ingresso</h3>
+              <div class="ing-fechamento-resumo-cotas" id="fechamento-resumo-tipos"
+                aria-label="Distribuição de bilhetes por tipo de ingresso"></div>
+            </section>
+
+            <div class="ing-gestao-actions-row">
+              <button type="button" class="ing-btn ing-btn--confirm" id="btn-copiar-relatorio">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copiar resumo para e-mail</span>
+              </button>
+            </div>
+
+            <div id="fechamento-copy-feedback" class="ing-alert-sucesso" role="status" aria-live="polite" hidden></div>
+
+            <details class="ing-relatorio-details">
+              <summary>Visualizar texto do resumo</summary>
+              <pre id="fechamento-preview" class="ing-relatorio-preview"></pre>
+            </details>
+          </div>
+        </section>
+
+      </div><!-- /.ing-main -->
+    </div><!-- /#gestao-conteudo-protegido -->
+  </main>
+
+  <script src="Js/dados.js"></script>
+  <script src="Js/bilhetes-store.js"></script>
+  <script src="Js/i18n.js"></script>
+  <script src="Js/gestao.js"></script>
+</body>
+
+</html>

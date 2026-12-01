@@ -1,0 +1,97 @@
+.ccbb-language {
+  position: relative;
+  z-index: 140;
+  flex: none;
+}
+
+.ccbb-language__trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 76px;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid var(--ccbb-line-strong, rgba(24, 21, 18, 0.26));
+  border-radius: 999px;
+  color: var(--ccbb-iron-ink, #181512);
+  background-color: var(--ccbb-stone-elevated, #fcfaf5);
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+}
+
+.ccbb-language__trigger::-webkit-details-marker {
+  display: none;
+}
+
+.ccbb-language__trigger svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.ccbb-language--dark .ccbb-language__trigger {
+  color: #faf6ee;
+  background-color: rgba(250, 246, 238, 0.08);
+  border-color: rgba(250, 246, 238, 0.36);
+}
+
+.ccbb-language__trigger:hover,
+.ccbb-language[open] .ccbb-language__trigger {
+  border-color: var(--ccbb-amber-accent, #8f5b14);
+}
+
+.ccbb-language--dark .ccbb-language__trigger:hover,
+.ccbb-language--dark[open] .ccbb-language__trigger {
+  background-color: rgba(250, 246, 238, 0.16);
+  border-color: #ebd096;
+}
+
+.ccbb-language__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  gap: 4px;
+  min-width: 190px;
+  padding: 6px;
+  border: 1px solid var(--ccbb-line, rgba(24, 21, 18, 0.13));
+  border-radius: 6px;
+  background-color: var(--ccbb-stone-elevated, #fcfaf5);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.ccbb-language__option {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 4px;
+  color: var(--ccbb-iron-ink, #181512);
+  background: transparent;
+  text-align: left;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.ccbb-language__option:hover,
+.ccbb-language__option:focus-visible {
+  background-color: var(--ccbb-stone-surface, #ebe3d5);
+}
+
+.ccbb-language__option[aria-pressed="true"] {
+  color: var(--ccbb-amber-accent, #8f5b14);
+  font-weight: 700;
+}
+
+.ccbb-language :focus-visible {
+  outline: 2px solid var(--ccbb-amber-accent, #8f5b14);
+  outline-offset: 3px;
+}
+
+.ccbb-language--dark :focus-visible {
+  outline-color: #f5e2b3;
+}

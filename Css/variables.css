@@ -1,0 +1,65 @@
+:root {
+  --ccbb-stone-bg: #f5f0e6;
+  --ccbb-stone-surface: #ebe3d5;
+  --ccbb-stone-elevated: #fcfaf5;
+  --ccbb-iron-ink: #181512;
+  --ccbb-bronze-muted: #5c5346;
+  --ccbb-amber-accent: #8f5b14;
+  --ccbb-crimson-badge: #9e2a2b;
+  --ccbb-open-green: #157347;
+
+  --ccbb-line: rgba(24, 21, 18, 0.13);
+  --ccbb-line-strong: rgba(24, 21, 18, 0.26);
+
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --ccbb-nav-h: 76px;
+  --ccbb-container: 1280px;
+  --ccbb-gut: 80px;
+  --ccbb-grid-gap: 24px;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+
+  --r-none: 0px;
+  --r-xs: 2px;
+  --r-sm: 4px;
+
+  --ccbb-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ccbb-dur: 180ms;
+  --ccbb-dur-photo: 600ms;
+
+  --ccbb-bg-primary: var(--ccbb-stone-bg);
+  --ccbb-bg-surface: var(--ccbb-stone-surface);
+  --ccbb-text-primary: var(--ccbb-iron-ink);
+  --ccbb-text-secondary: var(--ccbb-bronze-muted);
+  --ccbb-text-muted: var(--ccbb-bronze-muted);
+  --ccbb-gold-primary: var(--ccbb-amber-accent);
+  --ccbb-gold-light: var(--ccbb-amber-accent);
+  --ccbb-border-subtle: var(--ccbb-line);
+  --ccbb-border-medium: var(--ccbb-line-strong);
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --ccbb-gut: 48px;
+  }
+}
+
+@media (max-width: 639px) {
+  :root {
+    --ccbb-nav-h: 56px;
+    --ccbb-gut: 24px;
+    --ccbb-grid-gap: 12px;
+  }
+}

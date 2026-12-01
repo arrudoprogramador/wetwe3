@@ -1,0 +1,46 @@
+# Sistema Operacional
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+desktop.ini
+Desktop.ini
+*:Zone.Identifier
+
+# Logs e Relatorios
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+playwright-report/
+test-results/
+
+# Dependencias e Builds
+node_modules/
+dist/
+build/
+.cache/
+
+# Ambientes / IDEs / Ferramentas Locais e Skills
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+.env
+.env.*
+!.env.example
+.agents/
+.claude/
+.cursor/
+.codex/
+.gemini/
+.windsurf/
+skills-lock.json
+*.pdf
+Untitled_Scene_*.mp4

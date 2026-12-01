@@ -1,0 +1,8 @@
+#planejar-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  background-color: var(--ccbb-stone-elevated, #fcfaf5);
+  border-bottom: 1px solid var(--ccbb-line, rgba(24, 21, 18, 0.13));
+}

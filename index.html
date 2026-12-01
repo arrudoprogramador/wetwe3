@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description"
+    content="Centro Cultural Banco do Brasil São Paulo na Rua Álvares Penteado, 112. Da chegada da frota de 1808 ao edifício neoclássico de 1901: cinco andares de exposições, cinema e teatro gratuitos.">
+  <meta name="theme-color" content="#100e0b">
+  <title>CCBB São Paulo — Centro Cultural Banco do Brasil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="Css/variables.css">
+  <link rel="stylesheet" href="Css/base.css">
+  <link rel="stylesheet" href="Css/hero.css">
+  <link rel="stylesheet" href="Css/vitrine.css">
+  <link rel="stylesheet" href="Css/planejar.css">
+  <link rel="stylesheet" href="Css/como-fizemos.css">
+  <link rel="stylesheet" href="Css/footer.css">
+  <link rel="stylesheet" href="Css/language.css">
+</head>
+
+<body>
+  <!-- Navbar — João Pedro Arruda -->
+  <header class="ccbb-header" id="ccbb-header">
+    <div class="ccbb-wrap ccbb-header__bar">
+      <a class="ccbb-skip-link" href="#hero-section">Pular para o conteúdo principal</a>
+
+      <a href="#hero-section" class="ccbb-logo" aria-label="CCBB São Paulo — Início">
+        <img src="img/logo2.png" alt="Logo CCBB — Centro Cultural Banco do Brasil" class="ccbb-logo__img">
+        <span class="ccbb-logo__city">São Paulo</span>
+      </a>
+
+      <nav class="ccbb-nav" aria-label="Navegação principal">
+        <ul class="ccbb-nav__list">
+          <li><a href="#vitrine-section" class="ccbb-nav__link">Exposições</a></li>
+          <li><a href="#como-fizemos" class="ccbb-nav__link">Como fizemos</a></li>
+        </ul>
+      </nav>
+
+      <div class="ccbb-header__right">
+        <button type="button" class="ccbb-menu-btn" id="ccbb-menu-btn" aria-expanded="false"
+          aria-controls="ccbb-mobile-sheet" aria-label="Abrir menu de navegação">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+            <path class="ccbb-menu-btn__line ccbb-menu-btn__line--top" d="M2 5.5h14" stroke="currentColor"
+              stroke-width="1.6" stroke-linecap="round"></path>
+            <path class="ccbb-menu-btn__line ccbb-menu-btn__line--bottom" d="M2 12.5h14" stroke="currentColor"
+              stroke-width="1.6" stroke-linecap="round"></path>
+          </svg>
+        </button>
+        <details class="ccbb-language ccbb-language--dark" data-language-switcher>
+          <summary class="ccbb-language__trigger" aria-label="Idioma do site: Português (Brasil). Alterar idioma.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+            <span data-language-current>PT-BR</span>
+          </summary>
+          <div class="ccbb-language__menu" role="group" aria-label="Escolha o idioma">
+            <button type="button" class="ccbb-language__option" data-locale="pt-BR" aria-pressed="true">Português
+              (Brasil)</button>
+            <button type="button" class="ccbb-language__option" data-locale="en" aria-pressed="false">English</button>
+            <button type="button" class="ccbb-language__option" data-locale="es" aria-pressed="false">Español</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Full-Screen Sheet -->
+  <div class="ccbb-mobile-sheet" id="ccbb-mobile-sheet" hidden>
+    <ul class="ccbb-mobile-sheet__links">
+      <li><a href="#vitrine-section">Exposições em cartaz</a></li>
+      <li><a href="#como-fizemos">Como fizemos</a></li>
+      <li><a href="ingressos.html" style="color: var(--ccbb-amber-accent, #8f5b14); font-weight: 600;">Adquirir
+          ingressos</a></li>
+      <li><a href="gestao.html">Painel da Recepção</a></li>
+    </ul>
+    <div class="ccbb-mobile-sheet__foot">
+      <strong>Centro Cultural Banco do Brasil São Paulo</strong>
+      <span>Rua Álvares Penteado, 112, Centro Histórico</span>
+      <span>Quarta a segunda, das 9h às 20h (entrada gratuita)</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero — João Pedro Arruda -->
+    <section class="ccbb-journey" id="hero-section" aria-labelledby="ccbb-hero-h1">
+      <div class="ccbb-journey__sticky">
+        <div class="ccbb-chapter-layer" data-chapter="0">
+          <video id="ccbb-loop-video" class="ccbb-chapter-media ccbb-chapter-media--loop" preload="auto" loop muted
+            playsinline aria-hidden="true">
+            <source src="img/hero/bb-rotunda-loop.webm" type="video/webm">
+            <source src="img/hero/bb-rotunda-loop.mp4" type="video/mp4">
+          </video>
+
+          <video id="ccbb-flow-video" class="ccbb-chapter-media ccbb-chapter-media--intro"
+            poster="img/hero/poster-1808.jpg" preload="auto" autoplay muted playsinline
+            aria-label="Animação histórica de 1808 até a fachada e a rotunda real do Museu do Banco do Brasil em São Paulo">
+            <source src="img/hero/bb-historia-hero.webm" type="video/webm">
+            <source src="img/hero/bb-historia-hero.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="ccbb-chapter-scrim" aria-hidden="true"></div>
+
+        <div class="ccbb-cinema-stage">
+          <div class="ccbb-wrap ccbb-cinema-stage__inner">
+            <span class="ccbb-cinema-rule" aria-hidden="true"></span>
+            <h1 class="ccbb-cinema-title" id="ccbb-hero-h1">
+              Museu do&nbsp;<em>Banco&nbsp;do&nbsp;Brasil</em>
+            </h1>
+            <div class="ccbb-cinema-cta" style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+              <a href="#vitrine-section" class="ccbb-btn ccbb-btn--primary ccbb-btn--cinema">
+                <span>Explorar exposições</span>
+                <svg class="ccbb-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </a>
+              <a href="ingressos.html" class="ccbb-btn ccbb-btn--cinema"
+                style="background-color: var(--ccbb-amber-accent, #8f5b14); color: #fff; border: 1px solid var(--ccbb-amber-accent, #8f5b14); text-decoration: none;">
+                <span>Adquirir ingressos</span>
+                <svg class="ccbb-btn__arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrine — Lucas Sapucaia Pereira -->
+    <section id="vitrine-section" class="ccbb-vitrine" aria-labelledby="vitrine-heading">
+      <div class="ccbb-wrap ccbb-vitrine__inner">
+        <header class="ccbb-vitrine__header" data-reveal>
+          <div class="ccbb-vitrine__heading-group">
+            <span class="ccbb-vitrine__kicker">Programação Cultural • CCBB São Paulo</span>
+            <h2 id="vitrine-heading" class="ccbb-vitrine__title">
+              Exposições &amp; <em>Mostras</em>
+            </h2>
+          </div>
+          <p class="ccbb-vitrine__lead">
+            Cinco andares de arte contemporânea, residências artísticas, teatro, cinema e ações educativas no coração do
+            Centro Histórico.
+          </p>
+        </header>
+
+        <div class="ccbb-vitrine__controls" data-reveal>
+          <div class="ccbb-vitrine__tabs" role="tablist" aria-label="Filtrar programação por categoria">
+            <span class="ccbb-vitrine__tab-indicator" aria-hidden="true"></span>
+            <button type="button" class="ccbb-vitrine__tab is-active" role="tab" aria-selected="true"
+              data-filter="todas">
+              Todas <span class="ccbb-vitrine__tab-count" data-count="todas">6</span>
+            </button>
+            <button type="button" class="ccbb-vitrine__tab" role="tab" aria-selected="false" data-filter="exposicao">
+              Exposições <span class="ccbb-vitrine__tab-count" data-count="exposicao">2</span>
+            </button>
+            <button type="button" class="ccbb-vitrine__tab" role="tab" aria-selected="false" data-filter="palco-tela">
+              Teatro &amp; Cinema <span class="ccbb-vitrine__tab-count" data-count="palco-tela">2</span>
+            </button>
+            <button type="button" class="ccbb-vitrine__tab" role="tab" aria-selected="false"
+              data-filter="educativo-evento">
+              Educativo &amp; Eventos <span class="ccbb-vitrine__tab-count" data-count="educativo-evento">2</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="ccbb-vitrine__grid" id="vitrine-grid" role="region" aria-label="Lista de exposições e atrações">
+        </div>
+
+        <footer class="ccbb-vitrine__footer" data-reveal>
+          <div class="ccbb-vitrine__footer-note">
+            <strong>Visitação aberta ao público</strong>
+            <span>Consulte disponibilidade de horários e retire seu ingresso antecipadamente.</span>
+          </div>
+          <a href="ingressos.html" class="ccbb-vitrine__cta-all">
+            <span>Retirar ingressos gratuitos</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </footer>
+      </div>
+
+      <div class="ccbb-expo-modal" id="ccbb-expo-modal" role="dialog" aria-modal="true"
+        aria-labelledby="expo-modal-title" hidden>
+        <div class="ccbb-expo-modal__backdrop" data-modal-close></div>
+        <div class="ccbb-expo-modal__dialog">
+          <div class="ccbb-expo-modal__topbar">
+            <span class="ccbb-expo-modal__topbar-label">Detalhes da programação</span>
+            <button type="button" class="ccbb-expo-modal__close" data-modal-close
+              aria-label="Fechar detalhes da exposição">
+              <span>Fechar</span>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+          <div class="ccbb-expo-modal__body" id="expo-modal-body">
+            <h3 class="ccbb-expo-modal__title" id="expo-modal-title">Detalhes da programação</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-fizemos" class="cf-section" aria-labelledby="cf-title">
+      <div class="ccbb-wrap cf-inner">
+        <header class="cf-header">
+          <span class="cf-kicker">Do cliente ao código · Projeto Integrador 2026</span>
+          <h2 id="cf-title" class="cf-title">Como <em>fizemos</em></h2>
+          <p class="cf-lead">
+            Este site não começou no computador. Começou numa visita ao CCBB São Paulo, quando o Time Vértice
+            perguntou à equipe de atendimento como era o controle de bilhetes no dia a dia. A resposta virou
+            requisito, o requisito virou tela e a tela virou esta vitrine.
+          </p>
+        </header>
+
+        <div class="cf-grid">
+          <article class="cf-card">
+            <span class="cf-card__num">01</span>
+            <h3 class="cf-card__title">O cliente</h3>
+            <p>
+              O cliente é o <strong>CCBB São Paulo</strong>, uma instituição real, não uma persona fictícia.
+              O museu mantém exposições temporárias (cerca de três meses cada), cinema no primeiro andar,
+              teatro no segundo e atividades educativas como visitas mediadas e “Tardes Brincantes”.
+              O fluxo diário fica entre 1.000 e 1.500 visitantes.
+            </p>
+          </article>
+
+          <article class="cf-card">
+            <span class="cf-card__num">02</span>
+            <h3 class="cf-card__title">O problema</h3>
+            <p>
+              Os bilhetes eram contados um a um no fim do dia, enquanto funcionários dos andares usavam
+              contadores manuais. A equipe calculava a diferença entre bilhetes retirados e a contagem dos
+              andares e enviava o relatório por e-mail. Isso custava tempo, gerava retrabalho e piorava em
+              feriados e fins de semana.
+            </p>
+          </article>
+
+          <article class="cf-card">
+            <span class="cf-card__num">03</span>
+            <h3 class="cf-card__title">A entrevista</h3>
+            <p>
+              Conversa&nbsp;<strong>presencial em 03/10/2026</strong>&nbsp;com a recepcionista&nbsp;<strong>Letícia</strong>,
+              conduzida por&nbsp;<strong>Ryan Bernardes</strong>. O roteiro perguntou sobre o fluxo de visitantes,
+              as cotas de acesso, o trabalho manual do fechamento e o que a equipe queria ver mais rápido.
+            </p>
+          </article>
+        </div>
+
+        <section class="cf-quotes" aria-labelledby="cf-quotes-title">
+          <h3 id="cf-quotes-title" class="cf-section-title">Frases que mudaram o projeto</h3>
+          <!-- Confirmar as frases literais no áudio da entrevista antes da entrega (rascunho do professor). -->
+          <blockquote class="cf-quote">
+            <p>“Seria muito útil ter um botão para remover um bilhete específico quando nos enganamos na quantidade.”
+            </p>
+            <cite>Recepção · RF01</cite>
+          </blockquote>
+          <blockquote class="cf-quote">
+            <p>“Uma melhoria seria o horário atualizar sozinho.”</p>
+            <cite>Recepção · RF03</cite>
+          </blockquote>
+          <blockquote class="cf-quote">
+            <p>Ler os bilhetes “um a um” é a tarefa manual que mais toma tempo.</p>
+            <cite>Recepção · RF02 e RF05</cite>
+          </blockquote>
+        </section>
+
+        <section class="cf-requirements" aria-labelledby="cf-req-title">
+          <h3 id="cf-req-title" class="cf-section-title">Do requisito à tela</h3>
+          <p class="cf-section-desc">
+            Cada requisito que saiu da entrevista tem um lugar no site. Clique para ver a tela que o atende.
+          </p>
+          <div class="cf-table-wrap">
+            <table class="cf-table">
+              <caption class="sr-only">Requisitos funcionais e as telas do site que os atendem</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Requisito</th>
+                  <th scope="col">O que o visitante ou a recepção faz</th>
+                  <th scope="col">Onde ver</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">RF01</th>
+                  <td>Remove um bilhete específico sem refazer a reserva.</td>
+                  <td><a href="ingressos.html#step-3">Bilheteria · etapa 3</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">RF02</th>
+                  <td>Consulta os bilhetes emitidos em lotes de 20 por página.</td>
+                  <td><a href="gestao.html#view-rf02">Recepção · Bilhetes Emitidos</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">RF03</th>
+                  <td>Escolhe dia e horário sem recarregar a página.</td>
+                  <td><a href="ingressos.html#step-2">Bilheteria · etapa 2</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">RF04</th>
+                  <td>Registra uma lista de participantes do Educativo de uma vez.</td>
+                  <td><a href="gestao.html#view-rf04">Recepção · Grupos do Educativo</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">RF05</th>
+                  <td>Compara bilhetes retirados com a contagem dos andares.</td>
+                  <td><a href="gestao.html#view-rf05">Recepção · Fechamento do Dia</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">RF06</th>
+                  <td>Filtra os bilhetes por cota (Menor, Estrangeiro, Fila).</td>
+                  <td><a href="gestao.html#view-rf02">Recepção · filtro por cota</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">RF07</th>
+                  <td>Busca atividades e bilhetes por texto.</td>
+                  <td><a href="ingressos.html#step-1">Bilheteria · busca</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="cf-team" aria-labelledby="cf-team-title">
+          <h3 id="cf-team-title" class="cf-section-title">Quem fez o quê</h3>
+          <p class="cf-section-desc">As frentes de trabalho do Time Vértice, do levantamento de requisitos ao site
+            publicado.</p>
+
+          <div class="cf-team__grid">
+            <article class="cf-team__member">
+              <header class="cf-team__member-head">
+                <span class="cf-team__monogram" aria-hidden="true">JP</span>
+                <h4 class="cf-team__name">João Pedro Arruda</h4>
+              </header>
+              <ul class="cf-team__tasks" aria-label="Contribuições de João Pedro Arruda">
+                <li>Navbar do site</li>
+                <li>Hero do site</li>
+                <li>Vídeo de animação</li>
+                <li>Logo na guia</li>
+                <li>Card de exposições <span class="cf-team__with">com Lucas</span></li>
+                <li>Tela de login <span class="cf-team__with">com Gustavo</span></li>
+              </ul>
+            </article>
+
+            <article class="cf-team__member">
+              <header class="cf-team__member-head">
+                <span class="cf-team__monogram" aria-hidden="true">LP</span>
+                <h4 class="cf-team__name">Lucas Pereira</h4>
+              </header>
+              <ul class="cf-team__tasks" aria-label="Contribuições de Lucas Pereira">
+                <li>Footer do site</li>
+                <li>Seção “Como fizemos” <span class="cf-team__with">com Ryan</span></li>
+                <li>Card de exposições <span class="cf-team__with">com João</span></li>
+              </ul>
+            </article>
+
+            <article class="cf-team__member">
+              <header class="cf-team__member-head">
+                <span class="cf-team__monogram" aria-hidden="true">RB</span>
+                <h4 class="cf-team__name">Ryan Bernardes Jardim</h4>
+              </header>
+              <ul class="cf-team__tasks" aria-label="Contribuições de Ryan Bernardes Jardim">
+                <li>Levantamento de requisitos</li>
+                <li>Transcrição da entrevista</li>
+                <li>Seção “Como fizemos” <span class="cf-team__with">com Lucas</span></li>
+                <li>Seção de ingressos <span class="cf-team__with">com Gustavo</span></li>
+              </ul>
+            </article>
+
+            <article class="cf-team__member">
+              <header class="cf-team__member-head">
+                <span class="cf-team__monogram" aria-hidden="true">GP</span>
+                <h4 class="cf-team__name">Gustavo Paquiel</h4>
+              </header>
+              <ul class="cf-team__tasks" aria-label="Contribuições de Gustavo Paquiel">
+                <li>Pesquisa de dados para o array</li>
+                <li>Seção de ingressos <span class="cf-team__with">com Ryan</span></li>
+                <li>Tela de login <span class="cf-team__with">com João</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="cf-team__shared">
+            <span class="cf-team__shared-label">Trabalho coletivo</span>
+            <p>Entrevista com a recepção e documentação do projeto, realizadas por <strong>todos os
+                integrantes</strong>.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer — Lucas Sapucaia Pereira -->
+  <footer class="ccbb-footer" aria-label="Rodapé do CCBB São Paulo">
+    <div class="ccbb-wrap ccbb-footer__inner">
+      <div class="ccbb-footer__layout">
+        <div class="ccbb-footer__newsletter">
+          <span class="ccbb-footer__tag">Boletim Cultural</span>
+          <h2 class="ccbb-footer__title">Receba novas exposições e abertura de ingressos</h2>
+          <p class="ccbb-footer__desc">
+            Enviamos um resumo quinzenal com estreias, sessões comentadas de cinema e oficinas gratuitas do CCBB
+            Educativo.
+          </p>
+          <form class="ccbb-footer__form" id="ccbb-newsletter-form" novalidate>
+            <label for="ccbb-newsletter-email" class="sr-only">Seu e-mail para receber a programação</label>
+            <input type="email" id="ccbb-newsletter-email" name="email" placeholder="seu.email@exemplo.com" required
+              autocomplete="email">
+            <button type="submit">Inscrever-se</button>
+          </form>
+          <p class="ccbb-footer__feedback" id="ccbb-newsletter-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="ccbb-footer__links">
+          <div>
+            <h3>Programação</h3>
+            <ul>
+              <li><a href="#vitrine-section">Em cartaz agora</a></li>
+              <li><a href="#vitrine-section">Exposições e mostras</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Visita</h3>
+            <ul>
+              <li><a href="https://www.google.com/maps/search/CCBB%20S%C3%A3o%20Paulo%20S%C3%A3o%20Paulo"
+                  target="_blank">Rua Álvares Penteado, 112, Centro Histórico</a></li>
+              <li><a href="tel:+551142970600">(11) 4297-0600</a></li>
+              <li><a href="#vitrine-section">Quarta a segunda, 9h às 20h</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Unidades</h3>
+            <ul>
+              <li><a href="https://ccbb.com.br/sao-paulo/" target="_blank">São Paulo</a></li>
+              <li><a href="https://ccbb.com.br/rio-de-janeiro/" target="_blank">Rio de Janeiro</a></li>
+              <li><a href="https://ccbb.com.br/brasilia/" target="_blank">Brasília</a></li>
+              <li><a href="https://ccbb.com.br/belo-horizonte/" target="_blank">Belo Horizonte</a></li>
+              <li><a href="https://ccbb.com.br/salvador/" target="_blank">Salvador</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Explorar</h3>
+            <ul>
+              <li><a href="#hero-section">Início</a></li>
+              <li><a href="gestao.html">Recepção</a></li>
+              <li><a href="#como-fizemos">Como fizemos</a></li>
+              <li><a href="ingressos.html">Retirar ingressos</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ccbb-footer__foot">
+        <span>CCBB São Paulo</span>
+        <span>Entrada gratuita • Centro Cultural Banco do Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="Js/dados.js"></script>
+  <script src="Js/i18n.js"></script>
+  <script src="Js/hero.js"></script>
+  <script src="Js/vitrine.js"></script>
+  <script src="Js/footer.js"></script>
+</body>
+
+</html>
